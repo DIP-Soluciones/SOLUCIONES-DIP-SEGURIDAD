@@ -27,16 +27,22 @@ export function RandomLetterSwap({
       onMouseLeave={() => setIsHovered(false)}
       aria-label={label}
     >
-      <span aria-hidden="true" className="flex">
-        {label.split("").map((char, i) => (
-          <AnimatedLetter
-            key={i}
-            char={char}
-            isHovered={isHovered}
-            delay={i * staggerDuration}
-            prefersReducedMotion={prefersReducedMotion}
-          />
-        ))}
+      <span aria-hidden="true" className="flex whitespace-pre">
+        {label.split("").map((char, i) =>
+          char === " " ? (
+            <span key={i} className="whitespace-pre">
+              {" "}
+            </span>
+          ) : (
+            <AnimatedLetter
+              key={i}
+              char={char}
+              isHovered={isHovered}
+              delay={i * staggerDuration}
+              prefersReducedMotion={prefersReducedMotion}
+            />
+          )
+        )}
       </span>
     </span>
   );

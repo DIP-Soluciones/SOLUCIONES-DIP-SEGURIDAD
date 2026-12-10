@@ -388,7 +388,7 @@ export const siteContent: SiteContent = {
   nav: {
     links: [
       { label: "Soluciones", href: "#soluciones" },
-      { label: "Cómo trabajamos", href: "#como-trabajamos" },
+      { label: "Cómo Trabajamos", href: "#como-trabajamos" },
       { label: "Contacto", href: "#contacto" },
     ],
     ctaLabel: "Solicitar diagnóstico",
