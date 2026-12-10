@@ -1,4 +1,5 @@
 import Hero from "@/components/sections/Hero";
+import AlarmSpotlight from "@/components/sections/AlarmSpotlight";
 import Brands from "@/components/sections/Brands";
 import Solutions from "@/components/sections/Solutions";
 import FeaturedProducts from "@/components/sections/FeaturedProducts";
@@ -15,6 +16,7 @@ export default function Home() {
   return (
     <main className="flex-1">
       <Hero />
+      <AlarmSpotlight />
       <Brands />
       <Solutions />
       <FeaturedProducts />

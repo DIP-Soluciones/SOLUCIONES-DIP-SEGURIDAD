@@ -35,6 +35,19 @@ export interface HeroContent {
   secondaryHref: string;
 }
 
+export interface AlarmSpotlightContent {
+  eyebrow: string;
+  titleParts: readonly TitlePart[];
+  description: string;
+  highlights: readonly string[];
+  image: string;
+  imageAlt: string;
+  ctaLabel: string;
+  ctaHref: string;
+  whatsappLabel: string;
+  whatsappMessage: string;
+}
+
 export interface BrandItem {
   name: string;
   logo: string;
@@ -336,6 +349,7 @@ export interface SiteContent {
   socials: readonly SocialLink[];
   sections: {
     hero: HeroContent;
+    alarmSpotlight: AlarmSpotlightContent;
     brands: BrandsContent;
     solutions: SolutionsContent;
     featuredProducts: FeaturedProductsContent;
@@ -455,6 +469,28 @@ export const siteContent: SiteContent = {
       ctaHref: "#diagnostico",
       secondaryLabel: "Ver cómo trabajamos",
       secondaryHref: "#como-trabajamos",
+    },
+    alarmSpotlight: {
+      eyebrow: "Disuasión y monitoreo activo",
+      titleParts: [
+        { text: "Protección visible " },
+        { text: "las 24 horas.", highlight: true },
+      ],
+      description:
+        "Cada instalación DiP combina señalética disuasiva con sistemas de cámaras, portones, citofonía y alarmas para mantener tu hogar o empresa resguardados todo el día.",
+      highlights: [
+        "Monitoreo en tiempo real desde tu celular",
+        "Sensores de movimiento con alerta inmediata",
+        "Grabación continua 24/7 y respaldo técnico",
+      ],
+      image: "/images/alarma-activada-dip.jpg",
+      imageAlt:
+        "Señalética DiP Alarma Activada: cámaras, portones, citofonía, alarma, monitoreo, sensor y grabación 24/7",
+      ctaLabel: "Solicitar diagnóstico",
+      ctaHref: "#diagnostico",
+      whatsappLabel: "Consultar por WhatsApp",
+      whatsappMessage:
+        "Hola, me interesa cotizar un sistema de alarma, cámaras y monitoreo 24/7 con Soluciones DiP.",
     },
     brands: {
       eyebrow: "Trabajamos con marcas líderes",
