@@ -73,11 +73,11 @@ export default function Hero() {
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center md:object-[70%_center] opacity-60"
+          className="object-cover object-center md:object-[70%_center] opacity-75"
         />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_50%,var(--color-brand-dark),transparent_60%)] opacity-30" />
-        <div className="absolute inset-0 bg-background/60 md:hidden" />
-        <div className="absolute inset-0 hidden md:block bg-linear-to-r from-background via-background/70 to-transparent" />
+        <div className="absolute inset-0 bg-background/45 md:hidden" />
+        <div className="absolute inset-0 hidden md:block bg-linear-to-r from-background/75 via-background/50 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 h-1/4 bg-linear-to-t from-background to-transparent" />
       </div>
 
